@@ -1,16 +1,27 @@
-MIT License
+MIT-NC (Non-Commercial) License
 
 Copyright (c) 2026 VelaForge Labs
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute copies of the Software strictly
+for Non-Commercial Purposes (including academic research, frontier model
+evaluation, benchmarking, and personal study), subject to the following
+conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Attribution: The above copyright notice and this permission notice shall
+   be included in all copies or substantial portions of the Software.
+
+2. Non-Commercial Restriction: You may not use, sublicense, sell, or
+   distribute the Software, or any derivative work based upon the Software,
+   for any commercial advantage, commercial product, paid service, or
+   monetary compensation without prior written permission from VelaForge Labs
+   (shannon@velaforgelabs.com).
+
+3. Scope Notice: This license applies exclusively to the open benchmark
+   specification, schemas, examples, and validation scripts in this
+   repository. No license is granted to any proprietary VelaForge Labs engine
+   runtime, craft workshops, or held-out private evaluation suites.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

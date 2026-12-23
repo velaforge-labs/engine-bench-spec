@@ -31,6 +31,14 @@ Key architectural pillars evaluated by `VFB-2026`:
 | [`TASKS.md`](./TASKS.md) | The 10 public diagnostic multi-round tasks (`C1–D2`) plus 4 active **Impossible Frontier** challenges (`IMP-01`–`IMP-04`). |
 | [`VERIFICATION.md`](./VERIFICATION.md) | Deterministic GPU runtime probe specification, anti-cheat pixel/background-restoration verification contract, and TLA+ formal guard inventory. |
 | [`schemas/failure-telemetry.schema.json`](./schemas/failure-telemetry.schema.json) | Structured JSON Schema for exporting long-horizon agent failure trajectories, bottleneck classifications, and sandbox boundary cases. |
+| [`examples/sample-failure-telemetry.json`](./examples/sample-failure-telemetry.json) | Sanitized illustrative multi-round telemetry fixture demonstrating VFB-2026 failure taxonomy and real-GPU probe fields. |
+| [`scripts/validate-telemetry.mjs`](./scripts/validate-telemetry.mjs) | Zero-dependency Node.js validator for checking telemetry artifacts against `failure-telemetry.schema.json`. |
+
+### Quick Verification
+
+```sh
+node scripts/validate-telemetry.mjs examples/sample-failure-telemetry.json
+```
 
 ---
 

@@ -10,7 +10,7 @@ All arms operate from identical frozen prompts, licensed starting assets, hardwa
 
 | Arm | Environment | Purpose |
 |---|---|---|
-| **Arm A (Baseline Agent)** | General-purpose coding agent (e.g., `Claude Code`) with standard filesystem, terminal, and browser tools | Establishes raw general-purpose autonomous coding capability |
+| **Arm A (Baseline Agent)** | General-purpose frontier coding agent with standard filesystem, terminal, and browser tools | Establishes raw general-purpose autonomous coding capability |
 | **Arm B (Augmented Baseline)** | Same general-purpose coding agent + curated public game-dev skills, open libraries, and standard automation scripts | Measures ceiling of generic tooling without an agent-native engine |
 | **Arm C (Agent-Native Engine)** | Same underlying frontier model operating the VelaForge headless engine core, 40-tool MCP surface, craft workshops, and deterministic GPU verifier | Measures net quality, efficiency, and regression-protection gain from agent-native engine architecture |
 

@@ -29,11 +29,11 @@ Each task delivers the initial prompt in Round 0, followed by three sequential r
 
 These challenges represent unsolved long-horizon frontiers we explicitly target with next-generation multi-day autonomous models:
 
-### `IMP-01`: 3D Action Boss Combat + Hitstop + `<= 4 MB` Mobile Main Bundle at 60 FPS
-- **Objective**: Build a stylized third-person 3D boss encounter featuring light/heavy combos, dodge invulnerability frames, parry stagger/hitstop, multi-phase boss AI transitions, contact shadows, atmospheric water/fog shaders, and dynamic music transitions—exported as a standalone mobile mini-game under a hard `4 MB` main bundle / `20 MB` total package ceiling at steady 60 FPS.
+### `IMP-01`: 3D Action Boss Combat + Hitstop + Real-Time 60–120 FPS GPU Budget
+- **Objective**: Build a stylized third-person 3D boss encounter featuring light/heavy combos, dodge invulnerability frames, parry stagger/hitstop, multi-phase boss AI transitions, contact shadows, atmospheric water/fog shaders, and dynamic music transitions—exported as a standalone cross-platform build maintaining steady 60–120 FPS with strict draw-call and VRAM discipline.
 - **Current Failure Modes**:
   1. Single-pass and short-horizon coding loops drift on 3D bone-animation blending, hitbox timing, and hitstop feel;
-  2. Uncontrolled 3D meshes, PBR textures, and audio blow past the 4 MB main bundle and low-end mobile VRAM ceilings;
+  2. Uncontrolled 3D meshes, PBR textures, and shader recompilations blow past frame-time and GPU VRAM ceilings;
   3. Agents lack automated multi-frame action-trajectory regression loops to verify combat feel after code changes.
 
 ### `IMP-02`: Zero-Human-Rescue 10-Round High-Craft Delivery (`< 5%` Rollback Rate)

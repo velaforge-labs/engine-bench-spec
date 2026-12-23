@@ -40,7 +40,7 @@ In multi-round (4-round and 10-round, 60–100+ minute) autonomous runs comparin
 
 1. **Cross-Round Architectural Drift**: Fixing physics feel or adding Level 2 mechanics silently breaks earlier gameplay invariants, save compatibility, or UI state transitions.
 2. **Closed-Loop Visual & Kinesthetic Verification Stalls**: Models routinely exhaust 100+ verification calls or stall on subtle 3D shader/camera alignment, hitstop timing, mobile touch-target physics, or silent audio/visual fallback mismatches.
-3. **Strict Real-Time Performance & Bundle Ceilings**: Sustaining 60–120 FPS hardware WebGL 2 rendering alongside strict mobile mini-game bundle caps (`<= 4 MB` main bundle) and leak-free multi-zone GPU resource disposal remains unsolved in autonomous end-to-end runs.
+3. **Strict Real-Time Performance & Memory Ceilings**: Sustaining 60–120 FPS hardware WebGL 2 rendering alongside strict draw-call budgets, leak-free multi-zone GPU resource disposal, and lean cross-platform packaging remains unsolved in autonomous end-to-end runs.
 4. **Procedural 3D Asset-to-Gameplay Convergence**: Coordinating headless Blender geometry/retopology, PBR materials, rigging, and real-time gameplay code across multi-day refinement loops without human code rescue.
 
 ---

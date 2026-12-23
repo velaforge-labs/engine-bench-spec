@@ -4,7 +4,7 @@
 
 This repository publishes the **open evaluation specification, task matrix, anti-cheat verification contracts, and failure-telemetry schema** we use to benchmark long-horizon autonomous frontier coding agents on end-to-end 2D/3D game engineering.
 
-> **Repository Scope**: This repository contains only the open benchmark specification, task protocols, and telemetry schemas (`MIT License`). The proprietary VelaForge engine runtime, craft workshops, and private held-out test sets remain closed source and are available for direct evaluation under research collaboration agreements (e.g., frontier model safety and long-horizon reasoning evaluations).
+> **Repository Scope**: This repository contains only the open benchmark specification, task protocols, and telemetry schemas (`MIT-NC Non-Commercial License`, see [`LICENSE`](./LICENSE)). The proprietary VelaForge engine runtime, craft workshops, and private held-out test sets remain closed source and are available for direct evaluation under research collaboration agreements (e.g., frontier model safety and long-horizon reasoning evaluations).
 
 ---
 

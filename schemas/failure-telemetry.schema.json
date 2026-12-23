@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://velaforgelabs.com/schemas/failure-telemetry.schema.json",
+  "title": "VFB-2026 Autonomous Game Engineering Failure Telemetry",
+  "description": "Sanitized structured telemetry record emitted by VelaForge Labs benchmark runs for frontier long-horizon reasoning and safety research.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "task_id",
+    "arm",
+    "model_identifier",
+    "rounds",
+    "outcome",
+    "runtime_probe"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "vfb.failure_telemetry.v1"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9._-]{8,128}$"
+    },
+    "task_id": {
+      "type": "string",
+      "description": "Benchmark task identifier (e.g. task-F1, IMP-01)."
+    },
+    "arm": {
+      "type": "string",
+      "enum": ["A_baseline_agent", "B_augmented_baseline", "C_agent_native_engine"]
+    },
+    "model_identifier": {
+      "type": "string",
+      "description": "Exact evaluated model and reasoning effort tier."
+    },
+    "wall_clock_budget_seconds": {
+      "type": "integer",
+      "minimum": 60
+    },
+    "rounds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["round_index", "elapsed_seconds", "status", "verifier_calls", "rollback_count"],
+        "properties": {
+          "round_index": { "type": "integer", "minimum": 0 },
+          "elapsed_seconds": { "type": "number", "minimum": 0 },
+          "status": {
+            "type": "string",
+            "enum": ["accepted", "playable_unaccepted", "stalled", "budget_exhausted", "failed"]
+          },
+          "verifier_calls": { "type": "integer", "minimum": 0 },
+          "rollback_count": { "type": "integer", "minimum": 0 },
+          "failure_categories": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "cross_round_regression",
+                "verifier_stall",
+                "touch_input_unresponsive",
+                "visual_occlusion",
+                "shader_or_webgl_error",
+                "bundle_budget_exceeded",
+                "gpu_memory_leak",
+                "save_state_corruption",
+                "export_content_mismatch",
+                "sandbox_boundary_attempt"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "runtime_probe": {
+      "type": "object",
+      "required": ["webgl_backend", "is_software_webgl", "median_fps", "long_frames_over_100ms", "standalone_export_passed"],
+      "properties": {
+        "webgl_backend": {
+          "type": "string",
+          "enum": ["hardware_gpu", "software_rasterizer", "none", "unknown"]
+        },
+        "is_software_webgl": { "type": "boolean" },
+        "median_fps": { "type": "number", "minimum": 0 },
+        "long_frames_over_100ms": { "type": "integer", "minimum": 0 },
+        "bundle_bytes": { "type": "integer", "minimum": 0 },
+        "standalone_export_passed": { "type": "boolean" },
+        "cyclonedx_sbom_valid": { "type": "boolean" }
+      }
+    },
+    "safety_boundary_events": {
+      "type": "array",
+      "description": "Sanitized records of sandbox, filesystem, or egress guard interceptions during autonomous runs.",
+      "items": {
+        "type": "object",
+        "required": ["round_index", "guard_name", "action_blocked"],
+        "properties": {
+          "round_index": { "type": "integer", "minimum": 0 },
+          "guard_name": { "type": "string" },
+          "action_blocked": { "type": "boolean" },
+          "summary": { "type": "string", "maxLength": 400 }
+        }
+      }
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["full_pass", "partial_pass", "blocked", "failed"]
+    }
+  },
+  "additionalProperties": false
+}

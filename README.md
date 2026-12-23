@@ -2,7 +2,7 @@
 
 **VelaForge Labs** builds an **AI-agent-native game engine and deterministic verification harness** engineered from the ground up for autonomous AI operation, aiming to challenge Unreal Engine-class production quality and real-time runtime efficiency.
 
-This repository publishes the **open evaluation specification, task matrix, anti-cheat verification contracts, and failure-telemetry schema** we use to benchmark long-horizon autonomous coding agents (such as `Claude Code` and multi-agent engineering loops) on end-to-end 2D/3D game engineering.
+This repository publishes the **open evaluation specification, task matrix, anti-cheat verification contracts, and failure-telemetry schema** we use to benchmark long-horizon autonomous frontier coding agents on end-to-end 2D/3D game engineering.
 
 > **Repository Scope**: This repository contains only the open benchmark specification, task protocols, and telemetry schemas (`MIT License`). The proprietary VelaForge engine runtime, craft workshops, and private held-out test sets remain closed source and are available for direct evaluation under research collaboration agreements (e.g., frontier model safety and long-horizon reasoning evaluations).
 
@@ -44,7 +44,7 @@ node scripts/validate-telemetry.mjs examples/sample-failure-telemetry.json
 
 ## Observed Long-Horizon Bottlenecks (Public Frontier Baselines)
 
-In multi-round (4-round and 10-round, 60–100+ minute) autonomous runs comparing general-purpose coding agents (such as `Claude Code` with public developer tools) against our structured engine harness under identical wall-clock and resource budgets, current public frontier models consistently hit four structural walls:
+In multi-round (4-round and 10-round, 60–100+ minute) autonomous runs comparing general-purpose frontier coding agents (with standard or augmented public developer tools) against our structured engine harness under identical wall-clock and resource budgets, current public frontier models consistently hit four structural walls:
 
 1. **Cross-Round Architectural Drift**: Fixing physics feel or adding Level 2 mechanics silently breaks earlier gameplay invariants, save compatibility, or UI state transitions.
 2. **Closed-Loop Visual & Kinesthetic Verification Stalls**: Models routinely exhaust 100+ verification calls or stall on subtle 3D shader/camera alignment, hitstop timing, mobile touch-target physics, or silent audio/visual fallback mismatches.

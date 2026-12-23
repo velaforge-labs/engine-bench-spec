@@ -27,30 +27,29 @@ Each task delivers the initial prompt in Round 0, followed by three sequential r
 
 ## Part 2: Active Impossible Frontier (`IMP-01` – `IMP-04`)
 
-These challenges represent unsolved long-horizon frontiers we explicitly target with next-generation multi-day autonomous models:
+These challenges define unsolved multi-day, multi-agent engine frontiers engineered to stress-test next-generation autonomous reasoning and GPU-optimization models far beyond single-game prototyping:
 
-### `IMP-01`: 3D Action Boss Combat + Hitstop + Real-Time 60–120 FPS GPU Budget
-- **Objective**: Build a stylized third-person 3D boss encounter featuring light/heavy combos, dodge invulnerability frames, parry stagger/hitstop, multi-phase boss AI transitions, contact shadows, atmospheric water/fog shaders, and dynamic music transitions—exported as a standalone cross-platform build maintaining steady 60–120 FPS with strict draw-call and VRAM discipline.
-- **Current Failure Modes**:
-  1. Single-pass and short-horizon coding loops drift on 3D bone-animation blending, hitbox timing, and hitstop feel;
-  2. Uncontrolled 3D meshes, PBR textures, and shader recompilations blow past frame-time and GPU VRAM ceilings;
-  3. Agents lack automated multi-frame action-trajectory regression loops to verify combat feel after code changes.
+### `IMP-01`: GPU-Driven WebGPU / Compute Rendering Backend Rivaling Unreal Engine 5 Fidelity & Efficiency
+- **Objective**: Autonomously architect and kernel-optimize a GPU-driven rendering backend (WGSL compute-shader hierarchical meshlet LOD, two-pass Hi-Z occlusion culling, real-time radiance-cascade/voxel global illumination, clustered deferred lighting, and GPU-driven instancing for `250,000+` dynamic geometry instances) benchmarked head-to-head against an Unreal Engine 5 reference scene.
+- **Hard Acceptance Gates**:
+  1. Sustained **P99 frame time `<= 8.33 ms` (120 FPS)** with zero shader-compilation stutters under a hard **`<= 1.5 GB` VRAM ceiling**;
+  2. Multi-angle perceptual visual parity (**LPIPS `<= 0.08`**) across dynamic lighting and weather shifts;
+  3. Zero human shader or kernel hand-tuning across the multi-day optimization loop.
 
-### `IMP-02`: Zero-Human-Rescue 10-Round High-Craft Delivery (`< 5%` Rollback Rate)
-- **Objective**: From a single high-level creative brief, autonomously execute 8 to 10 consecutive production slices (design, procedural/multimodal asset binding, multi-level progression, meta-progression, full audio mix, and standalone export verification) with zero manual source edits and zero soft-locks.
-- **Current Failure Modes**:
-  1. Late-round feature additions silently break early-round mechanics or state transitions;
-  2. Multi-hour context drift degrades architectural boundaries across files;
-  3. Verifier loops stall on false-positive multimodal assertions or exhaust turn budgets before convergence.
+### `IMP-02`: 100+ Sequential Breaking Revisions — Engine Kernel + Live 3D World Co-Evolution
+- **Objective**: Coordinate autonomous multi-agent swarms over 48–72 continuous hours to co-evolve **both** the underlying agent-native engine kernel (archetype ECS, bit-exact deterministic fixed-timestep rigid-body & character physics, hot-swappable DAG shader/material compiler, transactional snapshot/rollback runtime) **and** a multi-system 3D action-RPG running on top of it across **100+ sequential breaking spec changes** with zero human code rescue.
+- **Hard Acceptance Gates**:
+  1. **`< 1%` rollback rate** and **100% deterministic input-replay equivalence** across engine versions;
+  2. Zero silent save-state migration regressions across all 100+ schema and gameplay revisions;
+  3. Zero violations across all active TLA+ concurrency, build-lease, and crash-recovery specifications.
 
-### `IMP-03`: Seamless Multi-Zone 3D Open World with Zero GPU Memory Leaks
-- **Objective**: Build a seamlessly connected 3-biome 3D exploration world (village, forest, ruins) supporting indoor/outdoor transitions, full day-night lighting cycles, persistent quest/save serialization, and strict `ResourceScope` disposal across zone streaming with zero frame-time hitches or VRAM leaks.
-- **Current Failure Modes**:
-  1. Cross-module contract drift across multi-file 3D architecture;
-  2. Unreleased GPU geometries, textures, and shader programs causing progressive frame drops during zone transitions;
-  3. Broken save-file compatibility across incremental schema edits.
+### `IMP-03`: Seamless `4 km²` Multi-Biome 3D World Streaming with 12-Hour Zero-Leak Soak & Live Editability
+- **Objective**: Orchestrate headless Blender procedural geometry/retopology/auto-rigging, physically-based material graphs, full-body IK + hitstop/destruction physics, and spatially coupled procedural audio across a seamlessly streamed 4-biome open world (`4 km²` continuous terrain, indoor/outdoor portal transitions, dynamic weather, and 24-hour GI cycle).
+- **Hard Acceptance Gates**:
+  1. Pass a **12-hour continuous automated GPU soak test** with **zero monotonic VRAM/heap growth** and **zero `> 16.6 ms` streaming hitches**;
+  2. Maintain **live transactional partial editability**: modifying weather, lighting, physics constants, or a biome's art direction propagates cleanly in `< 5 s` without rebuilding unaffected world assets.
 
-### `IMP-04`: 60-Second Gameplay Video to Playable 3D Kinesthetic Parity
-- **Objective**: Given a 60-second 3D gameplay reference video (e.g., racing, parkour, or third-person action) and an original theme replacement, autonomously extract camera FOV, movement velocity curves, pacing cadence, and visual mood, then iterate via automated real-GPU capture and side-by-side dynamic comparison until an original zero-IP-risk playable 3D level matches the reference feel.
-- **Current Failure Modes**:
-  1. Closed-loop alignment between rendered camera/motion telemetry and target video dynamics requires multi-day autonomous experimentation beyond current public frontier models.
+### `IMP-04`: Closed-Loop 60-Second AAA Reference Video to Playable 120 FPS 3D Engine Parity
+- **Objective**: Given only a 60-second AAA third-person action or high-speed driving gameplay capture plus an original IP brief, autonomously infer and synthesize both the underlying camera/physics/control subsystems AND an editable 3D scene graph—then iteratively self-correct via automated multi-angle hardware-GPU video capture, optical-flow/frame-pacing diffing, and deterministic input replay.
+- **Hard Acceptance Gates**:
+  1. Converge an original, zero-IP-risk standalone playable 3D build matching the reference's camera dynamics, input-to-motion latency curves, combat/physics cadence, and lighting hierarchy at **120 FPS** with zero manual code intervention.

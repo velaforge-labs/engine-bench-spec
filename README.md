@@ -59,7 +59,7 @@ In multi-round (4-round and 10-round, 60–100+ minute) autonomous runs comparin
 
 - **Organization**: VelaForge Labs
 - **Principal Contact**: Shannon Wells, Founder & Engine Architect
-- **Email**: `shannon@velaforgelabs.com`
+- **Email**: `research@velaforgelabs.com`
 - **Web**: `https://velaforgelabs.com`
 
 Sanitized reproducible harness bundles, Docker/macOS runner scripts, and structured failure telemetry datasets are available to collaborating frontier research labs upon request.
